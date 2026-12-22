@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="52" font-size="28" font-weight="bold" fill="#222">Secadora de filamento — ligações</text>
+<text x="40" y="80" font-size="15" fill="#666">Arduino Nano · OLED SSD1306 · DHT22 · botão PLA/PETG · módulo relé · lâmpada · fonte 5 V</text>
+<rect x="560" y="300" width="240" height="320" rx="10" fill="#1a5fa8" stroke="#333" stroke-width="2"/>
+<text x="680" y="450" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">Arduino</text>
+<text x="680" y="480" font-size="24" fill="#fff" text-anchor="middle" font-weight="bold">Nano</text>
+<circle cx="560" cy="360" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="574" y="365" font-size="14" fill="#fff" text-anchor="start" font-weight="bold">A4</text>
+<circle cx="560" cy="400" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="574" y="405" font-size="14" fill="#fff" text-anchor="start" font-weight="bold">A5</text>
+<circle cx="560" cy="540" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="574" y="545" font-size="14" fill="#fff" text-anchor="start" font-weight="bold">D3</text>
+<circle cx="800" cy="380" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="786" y="385" font-size="14" fill="#fff" text-anchor="end" font-weight="bold">D2</text>
+<circle cx="800" cy="540" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="786" y="545" font-size="14" fill="#fff" text-anchor="end" font-weight="bold">D7</text>
+<circle cx="640" cy="620" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="640" y="604" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<circle cx="720" cy="620" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="720" y="604" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<polyline points="640,620 640,650" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="612.0" y="650" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="640" y="668" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<polyline points="720,620 720,650" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="692.0" y="650" width="56" height="26" rx="6" fill="#212121"/>
+<text x="720" y="668" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<rect x="100" y="250" width="260" height="190" rx="10" fill="#1b1b1b" stroke="#333" stroke-width="2"/>
+<rect x="120" y="270" width="170" height="20" fill="#f9d71c"/>
+<rect x="120" y="292" width="170" height="64" fill="#29b6f6"/>
+<text x="205" y="285" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">PLA  50°C</text>
+<text x="205" y="330" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">48.5°C  32%</text>
+<text x="205" y="420" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">OLED 0.96&quot; I2C</text>
+<text x="205" y="400" font-size="12" fill="#bbb" text-anchor="middle">SSD1306 · 0x3C</text>
+<circle cx="360" cy="280" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="348" y="285" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">VCC</text>
+<circle cx="360" cy="310" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="348" y="315" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">GND</text>
+<circle cx="360" cy="360" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="348" y="365" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">SDA</text>
+<circle cx="360" cy="400" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="348" y="405" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">SCL</text>
+<polyline points="360,280 420,280" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="420.0" y="267" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="448" y="285" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<polyline points="360,310 420,310" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="420.0" y="297" width="56" height="26" rx="6" fill="#212121"/>
+<text x="448" y="315" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<polyline points="360,360 560,360" fill="none" stroke="#1e88e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="352" font-size="13" fill="#1e88e5" text-anchor="middle" font-weight="bold">SDA</text>
+<polyline points="360,400 560,400" fill="none" stroke="#43a047" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="460" y="392" font-size="13" fill="#43a047" text-anchor="middle" font-weight="bold">SCL</text>
+<polyline points="370,540 560,540" fill="none" stroke="#8e24aa" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="470" y="532" font-size="13" fill="#8e24aa" text-anchor="middle" font-weight="bold">D3</text>
+<polyline points="290,540 240,540 240,570" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="212.0" y="570" width="56" height="26" rx="6" fill="#212121"/>
+<text x="240" y="588" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<circle cx="290" cy="540" r="5" fill="#333"/><circle cx="370" cy="540" r="5" fill="#333"/>
+<polyline points="296,518 364,518" fill="none" stroke="#333" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,518 330,500" fill="none" stroke="#333" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="275" y="570" width="110" height="0.1" rx="10" fill="none" stroke="none" stroke-width="2"/>
+<text x="330" y="580" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">Botão</text>
+<text x="330" y="600" font-size="13" fill="#666" text-anchor="middle">PLA / PETG</text>
+<rect x="1000" y="110" width="160" height="190" rx="10" fill="#f5f5f5" stroke="#333" stroke-width="2"/>
+<rect x="1018" y="128" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="128" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="128" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="128" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="128" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1018" y="148" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="148" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="148" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="148" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="148" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1018" y="168" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="168" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="168" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="168" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="168" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1018" y="188" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="188" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="188" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="188" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="188" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1018" y="208" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="208" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="208" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="208" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="208" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1018" y="228" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1044" y="228" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1070" y="228" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1096" y="228" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<rect x="1122" y="228" width="18" height="12" rx="2" fill="#cfd8dc"/>
+<text x="1080" y="272" font-size="18" fill="#222" text-anchor="middle" font-weight="bold">DHT22</text>
+<circle cx="1020" cy="300" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1020" y="322" font-size="1" fill="#222" text-anchor="start"></text>
+<circle cx="1060" cy="300" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1060" y="322" font-size="1" fill="#222" text-anchor="start"></text>
+<circle cx="1100" cy="300" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1100" y="322" font-size="1" fill="#222" text-anchor="start"></text>
+<circle cx="1140" cy="300" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1140" y="322" font-size="1" fill="#222" text-anchor="start"></text>
+<text x="1020" y="292" font-size="11" fill="#666" text-anchor="middle">1</text>
+<text x="1060" y="292" font-size="11" fill="#666" text-anchor="middle">2</text>
+<text x="1100" y="292" font-size="11" fill="#666" text-anchor="middle">3</text>
+<text x="1140" y="292" font-size="11" fill="#666" text-anchor="middle">4</text>
+<polyline points="1020,300 1020,316" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="992.0" y="316" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="1020" y="334" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<polyline points="1140,300 1140,316" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1112.0" y="316" width="56" height="26" rx="6" fill="#212121"/>
+<text x="1140" y="334" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<polyline points="1060,300 1060,380 800,380" fill="none" stroke="#fb8c00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="880" y="372" font-size="13" fill="#fb8c00" text-anchor="middle" font-weight="bold">DATA</text>
+<text x="1100" y="318" font-size="12" fill="#999" text-anchor="middle">NC</text>
+<polyline points="950,380 950,350" fill="none" stroke="#fb8c00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="950" cy="380" r="6" fill="#fb8c00"/>
+<rect x="940" y="270" width="20" height="80" rx="3" fill="#e8d5b0" stroke="#333" stroke-width="2"/>
+<polyline points="950,270 950,240" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="922.0" y="214" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="950" y="232" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<text x="932" y="300" font-size="13" fill="#222" text-anchor="end" font-weight="bold">10 kΩ</text>
+<text x="932" y="318" font-size="12" fill="#666" text-anchor="end">pull-up*</text>
+<polyline points="1260,150 1260,192" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1232.0" y="124" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="1260" y="142" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<polyline points="1238,192 1282,192" fill="none" stroke="#333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1238,208 1282,208" fill="none" stroke="#333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1260,208 1260,250" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1232.0" y="250" width="56" height="26" rx="6" fill="#212121"/>
+<text x="1260" y="268" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<text x="1292" y="205" font-size="14" fill="#222" text-anchor="start" font-weight="bold">100 nF</text>
+<text x="1260" y="300" font-size="12" fill="#666" text-anchor="middle">junto aos pinos</text>
+<text x="1260" y="316" font-size="12" fill="#666" text-anchor="middle">do DHT22</text>
+<rect x="880" y="500" width="200" height="140" rx="10" fill="#1565c0" stroke="#333" stroke-width="2"/>
+<text x="985" y="580" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">Módulo relé</text>
+<text x="985" y="600" font-size="13" fill="#cfe3ff" text-anchor="middle">5 V</text>
+<circle cx="880" cy="540" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="892" y="545" font-size="13" fill="#fff" text-anchor="start" font-weight="bold">IN</text>
+<polyline points="800,540 880,540" fill="none" stroke="#c9a400" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="532" font-size="13" fill="#9a7d00" text-anchor="middle" font-weight="bold">D7</text>
+<circle cx="915" cy="640" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="915" y="630" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">VCC</text>
+<polyline points="915,640 915,670" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="887.0" y="670" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="915" y="688" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<circle cx="995" cy="640" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="995" y="630" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<polyline points="995,640 995,670" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="967.0" y="670" width="56" height="26" rx="6" fill="#212121"/>
+<text x="995" y="688" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<circle cx="1080" cy="530" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1068" y="535" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">COM</text>
+<circle cx="1080" cy="565" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1068" y="570" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">NO</text>
+<circle cx="1080" cy="600" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1068" y="605" font-size="13" fill="#fff" text-anchor="end" font-weight="bold">NC</text>
+<rect x="1000" y="780" width="360" height="80" rx="10" fill="#fff3e0" stroke="#e65100" stroke-width="2"/>
+<text x="1180" y="808" font-size="16" fill="#e65100" text-anchor="middle" font-weight="bold">⚠ Rede elétrica 127/220 V</text>
+<text x="1060" y="846" font-size="13" fill="#6d4c41" text-anchor="middle" font-weight="bold">FASE</text>
+<text x="1300" y="846" font-size="13" fill="#1565c0" text-anchor="middle" font-weight="bold">NEUTRO</text>
+<polyline points="1060,780 1060,740 1130,740 1130,530 1080,530" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1112" y="640" width="36" height="60" rx="6" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="1158" y="675" font-size="13" fill="#222" text-anchor="start" font-weight="bold">Fusível</text>
+<polyline points="1080,565 1190,565 1190,480 1240,480" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1240" y="466" width="60" height="28" rx="6" fill="#ffccbc" stroke="#333" stroke-width="2"/>
+<text x="1270" y="460" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">Fusível térmico 75°C</text>
+<polyline points="1300,480 1330,480 1330,560" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1330" cy="600" r="40" fill="#fff59d" stroke="#333" stroke-width="3"/>
+<polyline points="1302,572 1358,628" fill="none" stroke="#333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1358,572 1302,628" fill="none" stroke="#333" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1282" y="600" font-size="14" fill="#222" text-anchor="end" font-weight="bold">Lâmpada</text>
+<text x="1282" y="617" font-size="12" fill="#666" text-anchor="end">incandescente</text>
+<polyline points="1330,640 1330,720 1300,720 1300,780" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80" y="700" width="220" height="110" rx="10" fill="#37474f" stroke="#333" stroke-width="2"/>
+<text x="190" y="745" font-size="20" fill="#fff" text-anchor="middle" font-weight="bold">Fonte 5 V</text>
+<text x="190" y="770" font-size="13" fill="#cfd8dc" text-anchor="middle">alimenta tudo</text>
+<circle cx="300" cy="730" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="288" y="735" font-size="16" fill="#fff" text-anchor="end" font-weight="bold">+</text>
+<circle cx="300" cy="780" r="5" fill="#fff" stroke="#333" stroke-width="2"/>
+<text x="288" y="785" font-size="16" fill="#fff" text-anchor="end" font-weight="bold">−</text>
+<polyline points="300,730 350,730" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="350.0" y="717" width="56" height="26" rx="6" fill="#d32f2f"/>
+<text x="378" y="735" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5V</text>
+<polyline points="300,780 350,780" fill="none" stroke="#212121" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="350.0" y="767" width="56" height="26" rx="6" fill="#212121"/>
+<text x="378" y="785" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">GND</text>
+<text x="440" y="730" font-size="14" fill="#222" text-anchor="start" font-weight="bold">Etiquetas iguais estão ligadas entre si:</text>
+<text x="440" y="752" font-size="14" fill="#444" text-anchor="start">todos os  5V  vão no + da fonte e todos os  GND  no − da fonte.</text>
+<text x="440" y="782" font-size="13" fill="#666" text-anchor="start">* Resistor de 10 kΩ só se o DHT22 for o sensor sem placa.</text>
+<text x="440" y="802" font-size="13" fill="#666" text-anchor="start">Relé que liga com LOW: mude RELE_ATIVO_BAIXO para true no código.</text>
+<text x="440" y="822" font-size="13" fill="#666" text-anchor="start">Fase passa pelo relé; o neutro vai direto à lâmpada.</text>
+</svg>

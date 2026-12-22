@@ -11,6 +11,31 @@ Secadora de filamento para impressão 3D, com display OLED 0.96" para mostrar te
 | `eletronica/` | Esquema de ligação e pinagem |
 | `fotos/` | Fotos da montagem |
 
+## Funcionamento
+
+| Modo | Temperatura | Tempo |
+|---|---|---|
+| PLA | 50 °C | 4 h |
+| PETG | 60 °C | 6 h |
+
+- A lâmpada liga 2 °C abaixo do alvo e desliga ao atingi-lo.
+- **Botão:** um toque abre a tela de modo já no próximo modo; outro toque alterna.
+  Depois de 3 s sem toque o modo é confirmado e a secagem recomeça.
+- Ao fim do tempo a lâmpada desliga e aparece **PRONTO**.
+- **Segurança:** a lâmpada desliga se o sensor falhar ou se passar de 75 °C.
+
+### Telas
+
+As telas 1, 2 e 3 se alternam a cada 5 segundos.
+
+![Telas do display](telas/telas_oled_amarelo_azul.png)
+
+## Ligações
+
+![Diagrama de ligações](eletronica/ligacoes.png)
+
+Detalhes, lista de componentes e simulação em [`eletronica/`](eletronica/).
+
 ## Peças
 
 ### Gabarito do display OLED (`modelos/oled_teste`)

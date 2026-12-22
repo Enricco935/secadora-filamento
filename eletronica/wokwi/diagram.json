@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "author": "Enricco935",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-nano", "id": "nano", "top": 0, "left": 0, "attrs": {} },
+    { "type": "board-ssd1306", "id": "oled", "top": -140, "left": 20, "attrs": { "i2cAddress": "0x3c" } },
+    { "type": "wokwi-dht22", "id": "dht", "top": -160, "left": 200, "attrs": { "temperature": "25", "humidity": "60" } },
+    { "type": "wokwi-pushbutton", "id": "btn", "top": 120, "left": -120, "attrs": { "color": "blue", "label": "PLA/PETG" } },
+    { "type": "wokwi-relay-module", "id": "rele", "top": 140, "left": 220, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r1", "top": 240, "left": 380, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "lampada", "top": 280, "left": 420, "attrs": { "color": "yellow", "label": "Lampada" } }
+  ],
+  "connections": [
+    [ "oled:GND", "nano:GND.2", "black", [] ],
+    [ "oled:VCC", "nano:5V", "red", [] ],
+    [ "oled:SDA", "nano:A4", "blue", [] ],
+    [ "oled:SCL", "nano:A5", "green", [] ],
+    [ "dht:VCC", "nano:5V", "red", [] ],
+    [ "dht:GND", "nano:GND.2", "black", [] ],
+    [ "dht:SDA", "nano:2", "orange", [] ],
+    [ "btn:1.l", "nano:3", "purple", [] ],
+    [ "btn:2.l", "nano:GND.1", "black", [] ],
+    [ "rele:VCC", "nano:5V", "red", [] ],
+    [ "rele:GND", "nano:GND.1", "black", [] ],
+    [ "rele:IN", "nano:7", "gold", [] ],
+    [ "rele:COM", "nano:5V", "red", [] ],
+    [ "rele:NO", "r1:1", "gold", [] ],
+    [ "r1:2", "lampada:A", "gold", [] ],
+    [ "lampada:C", "nano:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}
