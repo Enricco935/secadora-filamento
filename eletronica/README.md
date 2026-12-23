@@ -9,8 +9,7 @@
 | 1 | Arduino Nano | ATmega328P |
 | 1 | Display OLED 0.96" I2C SSD1306 | 128x64, azul/amarelo, endereço 0x3C |
 | 1 | Sensor DHT22 (AM2302) | temperatura e umidade |
-| 1 | Capacitor cerâmico 100 nF | desacoplamento do DHT22 |
-| 1 | Resistor 10 kΩ | pull-up do DHT22 (só se for o sensor "pelado", sem placa) |
+| 1 | Capacitor cerâmico 100 nF | filtro da alimentação (opcional) |
 | 1 | Botão (push button) | alterna PLA / PETG |
 | 1 | Módulo relé 5 V (1 canal) | liga e desliga a lâmpada |
 | 1 | Lâmpada incandescente ou halógena + bocal | fonte de calor (lâmpada LED não esquenta) |
@@ -20,18 +19,25 @@
 
 | De | Para |
 |---|---|
-| Fonte 5V **+** | Nano **5V**, OLED **VCC**, DHT22 **VCC**, relé **VCC** |
+| Fonte 5V **+** | Nano **5V**, OLED **VCC**, relé **VCC** |
 | Fonte 5V **−** | Nano **GND**, OLED **GND**, DHT22 **GND**, relé **GND** |
 | OLED **SDA** | Nano **A4** |
 | OLED **SCL** | Nano **A5** |
-| DHT22 **DATA** | Nano **D2** |
-| Capacitor 100 nF | entre **VCC** e **GND** do DHT22, o mais perto possível do sensor |
-| Resistor 10 kΩ | entre **DATA** e **VCC** do DHT22 (se o sensor não tiver placa) |
-| Botão | entre Nano **D3** e **GND** (usa o pull-up interno) |
+| DHT22 **VCC** (pino 1) | Nano **D9** (o código liga o sensor só na hora de ler) |
+| DHT22 **DATA** (pino 2) | Nano **D2** (sem resistor: usa o pull-up interno) |
+| Capacitor 100 nF | entre **5V** e **GND** do Nano (opcional) |
+| Botão | entre Nano **D4** e **GND** (usa o pull-up interno) |
 | Relé **IN** | Nano **D7** |
 | Relé **COM** e **NO** | em série com a lâmpada (ver abaixo) |
 
 Pinagem do DHT22 sem placa, de frente para a grade: 1 = VCC, 2 = DATA, 3 = não usado, 4 = GND.
+
+### Por que o DHT22 é ligado no D9
+
+O DHT22 usado aqui mede certo logo depois de ligar, mas com o tempo a leitura sobe sozinha
+(de ~30 °C até mais de 70 °C, com o sensor frio). Para contornar, o VCC do sensor vem do pino
+**D9**: a cada 5 s o código liga o sensor, espera 1,5 s, faz uma leitura e desliga de novo.
+Com um sensor bom (ou trocando por AHT20/SHT31), isso não é necessário.
 
 ## Simulação (Wokwi)
 

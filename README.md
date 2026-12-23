@@ -26,9 +26,9 @@ Secadora de filamento para impressão 3D, com display OLED 0.96" para mostrar te
 
 ### Telas
 
-As telas 1, 2 e 3 se alternam a cada 5 segundos.
+As telas 1, 2 e 3 se alternam a cada 5 segundos. O modo (PLA/PETG) aparece em letras grandes na faixa amarela.
 
-![Telas do display](telas/telas_oled_amarelo_azul.png)
+![Telas do display](telas/telas_oled.png)
 
 ## Ligações
 
@@ -37,6 +37,18 @@ As telas 1, 2 e 3 se alternam a cada 5 segundos.
 Detalhes, lista de componentes e simulação em [`eletronica/`](eletronica/).
 
 ## Peças
+
+### Caixa do painel (`modelos/suporte_painel`)
+Caixa de parede que vai por fora da caixa de isopor, com o display e o botão
+na tampa inclinada (virada para cima) e o Arduino Nano dentro.
+
+- **Carcaça:** parafusada na parede do isopor pelo fundo (4 furos de 4,5 mm), com 2 passa-cabos,
+  berço para o Nano e furo lateral para a USB. Imprimir com o fundo na mesa, sem suporte.
+- **Tampa:** encaixe para o case do OLED (31,8 × 31,1 × 6 mm) e furo de 17 mm para o botão;
+  travada por 4 parafusos M3 × 10 pelas laterais. Imprimir com a face de fora na mesa.
+- Paredes de 1,35 mm (3 linhas de 0,45 mm), pensadas para PETG; cerca de 39 g no total.
+
+O display vai dentro de um case baixado do MakerWorld (não incluído neste repositório).
 
 ### Gabarito do display OLED (`modelos/oled_teste`)
 Placa de teste de 0,84 mm (3 camadas de 0,28 mm) para conferir o encaixe do display
@@ -56,7 +68,11 @@ criada por **Marlon Nardi**
 licenciada sob [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 **Modificações:**
-- Suporte para display OLED 0.96" I2C (SSD1306)
+- Firmware próprio, com telas no display OLED 0.96" I2C (SSD1306) e modos PLA/PETG
+- Caixa do painel para display, botão e Arduino Nano
+- Gabarito de teste do display
+
+O case do display OLED usado na caixa do painel foi baixado do MakerWorld e pertence ao seu autor.
 
 Esta versão modificada é distribuída sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Veja o arquivo [LICENSE](LICENSE).
