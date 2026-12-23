@@ -48,7 +48,7 @@ na tampa inclinada (virada para cima) e o Arduino Nano dentro.
   travada por 4 parafusos M3 × 10 pelas laterais. Imprimir com a face de fora na mesa.
 - Paredes de 1,35 mm (3 linhas de 0,45 mm), pensadas para PETG; cerca de 39 g no total.
 
-O display vai dentro de um case baixado do MakerWorld (não incluído neste repositório).
+O display vai dentro de o [SSD1306 OLED Display Screen Case](https://makerworld.com/pt/models/733170-ssd1306-oled-display-screen-case), baixado do MakerWorld (não incluído neste repositório).
 
 ### Gabarito do display OLED (`modelos/oled_teste`)
 Placa de teste de 0,84 mm (3 camadas de 0,28 mm) para conferir o encaixe do display
@@ -72,7 +72,7 @@ licenciada sob [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - Caixa do painel para display, botão e Arduino Nano
 - Gabarito de teste do display
 
-O case do display OLED usado na caixa do painel foi baixado do MakerWorld e pertence ao seu autor.
+O case do display OLED usado na caixa do painel é o [SSD1306 OLED Display Screen Case](https://makerworld.com/pt/models/733170-ssd1306-oled-display-screen-case), baixado do MakerWorld, e pertence ao seu autor.
 
 Esta versão modificada é distribuída sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Veja o arquivo [LICENSE](LICENSE).
