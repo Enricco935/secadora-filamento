@@ -13,6 +13,7 @@
 #include <Adafruit_SSD1306.h>
 #include <DHT.h>
 #include <EEPROM.h>
+#include <avr/wdt.h>
 
 // ---------- Pinos ----------
 const uint8_t PINO_DHT   = 2;
@@ -22,7 +23,7 @@ const uint8_t PINO_RELE  = 7;
 
 // Muitos modulos rele ligam com sinal LOW. Se o seu ligar
 // a lampada ao contrario, troque para true.
-const bool RELE_ATIVO_BAIXO = false;
+const bool RELE_ATIVO_BAIXO = true;
 
 // ---------- Modos ----------
 struct Modo {
@@ -270,7 +271,26 @@ void verificarBotao() {
   }
 }
 
+// ---------- Protecao contra travamento ----------
+// Se o programa ficar parado 4 s (ex.: interferencia do rele no display),
+// o watchdog desliga a lampada e reinicia o programa.
+// Usa o modo de interrupcao do watchdog porque o bootloader antigo de
+// alguns Nano entra em loop depois de um reset normal do watchdog.
+ISR(WDT_vect) {
+  digitalWrite(PINO_RELE, RELE_ATIVO_BAIXO ? HIGH : LOW);   // lampada desligada
+  asm volatile("jmp 0");                                     // reinicia o programa
+}
+
+void ligarWatchdog() {
+  cli();
+  wdt_reset();
+  WDTCSR = (1 << WDCE) | (1 << WDE);
+  WDTCSR = (1 << WDIE) | (1 << WDP3);   // so interrupcao, 4 s
+  sei();
+}
+
 void setup() {
+  wdt_disable();
   pinMode(PINO_RELE, OUTPUT);
   setLampada(false);
   pinMode(PINO_BOTAO, INPUT_PULLUP);
@@ -297,11 +317,16 @@ void setup() {
   tela.display();
   delay(1500);
 
+  // Se o display nao responder em 25 ms, desiste em vez de travar
+  Wire.setWireTimeout(25000, true);
+
   iniciarSecagem();
   ultimaLeitura = millis() - LEITURA_MS;   // primeira leitura logo no inicio
+  ligarWatchdog();
 }
 
 void loop() {
+  wdt_reset();
   verificarBotao();
 
   unsigned long agora = millis();
@@ -324,5 +349,10 @@ void loop() {
   if (agora - ultimoDesenho >= REDESENHO_MS) {
     ultimoDesenho = agora;
     desenhar();
+    // Comunicacao com o display falhou: reconfigura ele e segue
+    if (Wire.getWireTimeoutFlag()) {
+      Wire.clearWireTimeoutFlag();
+      tela.begin(SSD1306_SWITCHCAPVCC, 0x3C, false, false);
+    }
   }
 }
