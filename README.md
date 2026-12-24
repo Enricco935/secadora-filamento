@@ -50,6 +50,15 @@ na tampa inclinada (virada para cima) e o Arduino Nano dentro.
 
 O display vai dentro do [SSD1306 OLED Display Screen Case](https://makerworld.com/pt/models/733170-ssd1306-oled-display-screen-case), baixado do MakerWorld (não incluído neste repositório).
 
+### Pés da caixa (`modelos/pe_caixa`)
+Pé quadrado de cantos arredondados que levanta a caixa de isopor 70 mm. Imprima 4.
+
+- Placa de 50 × 50 mm que cola no fundo da caixa; cerca de 39 × 39 mm no chão
+- Furo de 4,5 mm no centro para parafusar, se preferir (M4 atravessando o fundo, com arruela larga por dentro)
+- Imprimir em **modo vaso**, com a placa virada para a mesa, 1,2 mm de camadas sólidas no fundo
+  e largura de linha de 0,6 a 0,8 mm (cerca de 12 a 16 g cada em PETG)
+- Para colar no isopor, use cola de contato para isopor ou cola quente em temperatura baixa
+
 ### Gabarito do display OLED (`modelos/oled_teste`)
 Placa de teste de 0,84 mm (3 camadas de 0,28 mm) para conferir o encaixe do display
 OLED 0.96" I2C SSD1306 (128x64, azul/amarelo) antes de imprimir o suporte definitivo.
@@ -71,6 +80,7 @@ licenciada sob [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - Firmware próprio, com telas no display OLED 0.96" I2C (SSD1306) e modos PLA/PETG
 - Caixa do painel para display, botão e Arduino Nano
 - Gabarito de teste do display
+- Pés para a caixa de isopor
 
 O case do display OLED usado na caixa do painel é o [SSD1306 OLED Display Screen Case](https://makerworld.com/pt/models/733170-ssd1306-oled-display-screen-case), baixado do MakerWorld, e pertence ao seu autor.
 
